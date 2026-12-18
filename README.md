@@ -45,7 +45,7 @@ The server runs with [uv](https://docs.astral.sh/uv/); nothing else needs instal
 hermes mcp add transparent-classroom \
   --env TC_API_TOKEN=YOUR_TOKEN \
   --command uvx \
-  --args --from git+https://github.com/akshayalohia/transparent-classroom-mcp transparent-classroom-mcp
+  --args --from git+https://github.com/akshaya-bots/transparent-classroom-mcp transparent-classroom-mcp
 ```
 
 Or in `~/.hermes/config.yaml`, with the token kept in `~/.hermes/.env` as `TC_API_TOKEN`:
@@ -54,7 +54,7 @@ Or in `~/.hermes/config.yaml`, with the token kept in `~/.hermes/.env` as `TC_AP
 mcp_servers:
   transparent-classroom:
     command: uvx
-    args: ["--from", "git+https://github.com/akshayalohia/transparent-classroom-mcp", "transparent-classroom-mcp"]
+    args: ["--from", "git+https://github.com/akshaya-bots/transparent-classroom-mcp", "transparent-classroom-mcp"]
     env:
       TC_API_TOKEN: "${TC_API_TOKEN}"
 ```
@@ -68,7 +68,7 @@ Then start a new chat (or run `/reload mcp`) and ask: "List our Transparent Clas
   "mcpServers": {
     "transparent-classroom": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/akshayalohia/transparent-classroom-mcp", "transparent-classroom-mcp"],
+      "args": ["--from", "git+https://github.com/akshaya-bots/transparent-classroom-mcp", "transparent-classroom-mcp"],
       "env": { "TC_API_TOKEN": "YOUR_TOKEN" }
     }
   }
