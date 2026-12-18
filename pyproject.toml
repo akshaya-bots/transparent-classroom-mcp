@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "transparent-classroom-mcp"
+version = "0.1.0"
+description = "Read-only MCP server for the Transparent Classroom API"
+license = { text = "MIT" }
+authors = [{ name = "Akshaya Lohia" }]
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.22.0,<2"]
+
+[project.scripts]
+transparent-classroom-mcp = "transparent_classroom_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/transparent_classroom_mcp"]
