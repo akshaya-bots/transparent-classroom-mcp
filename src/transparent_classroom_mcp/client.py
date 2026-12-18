@@ -51,8 +51,9 @@ def get_config() -> tuple[str, str, str | None]:
     token = os.environ.get("TC_API_TOKEN", "").strip()
     if not token:
         raise ConfigError(
-            "TC_API_TOKEN is not set. Create an API token in Transparent Classroom "
-            "(your profile page) and export it as TC_API_TOKEN."
+            "TC_API_TOKEN is not set. Get your token from "
+            "https://www.transparentclassroom.com/api/v1/authenticate.json (see README) "
+            "and set it as TC_API_TOKEN."
         )
     if any(c in token for c in "\r\n"):
         raise ConfigError("TC_API_TOKEN contains a line break; check the value.")
